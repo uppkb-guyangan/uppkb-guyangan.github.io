@@ -2264,7 +2264,7 @@ function renderDetail(d){
     : "";
   const phoneAction=(p.copyPhone&&phone?'<button class="action-btn" id="copyPhone">Salin Telepon</button>':"")+
     (state.detailSource==="BLANKO"&&canWhatsApp&&phone?'<button class="action-btn gold" id="waBtn">WhatsApp</button>':disputeWhatsAppActions);
-  const kejaksaanAction=c.no_blanko&&hasCourtFine(d)
+  const kejaksaanAction=c.no_blanko
     ? '<button class="action-btn gold" id="kejaksaanBtn">⚖ Buka E-Tilang Kejaksaan ↗</button>'
     : "";
   const showManualStatus=state.detailSource!=="SHIPPING";
